@@ -1,606 +1,554 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-  <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  
-  <meta name="copyright" content="MACode ID, https://www.macodeid.com/">
-  
-  <title>Sanjiv Kannaa - Portfolio</title>
-  
-  <link rel="icon" type="image/png" href="./assets/img/jsk-logo.jpeg">
-
-  <link rel="stylesheet" type="text/css" href="./assets/css/themify-icons.css">
-  
-  <link rel="stylesheet" type="text/css" href="./assets/css/bootstrap.css">
-
-  <link rel="stylesheet" type="text/css" href="./assets/vendor/animate/animate.css">
-  
-  <link rel="stylesheet" type="text/css" href="./assets/vendor/owl-carousel/owl.carousel.css">
-  
-  <link rel="stylesheet" type="text/css" href="./assets/vendor/perfect-scrollbar/css/perfect-scrollbar.css">
-  
-  <link rel="stylesheet" type="text/css" href="./assets/vendor/nice-select/css/nice-select.css">
-  
-  <link rel="stylesheet" type="text/css" href="./assets/vendor/fancybox/css/jquery.fancybox.min.css">
-  
-  <link rel="stylesheet" type="text/css" href="./assets/css/virtual.css">
-  
-  <link rel="stylesheet" type="text/css" href="./assets/css/topbar.virtual.css">
-  
-  <script src="./assets/js/jquery-3.5.1.min.js"></script>
-    
-  <script src="./assets/js/bootstrap.bundle.min.js"></script>
-    
-  <script src="./assets/vendor/owl-carousel/owl.carousel.min.js"></script>
-    
-  <script src="./assets/vendor/perfect-scrollbar/js/perfect-scrollbar.js"></script>
-    
-  <script src="./assets/vendor/isotope/isotope.pkgd.min.js"></script>
-    
-  <script src="./assets/vendor/nice-select/js/jquery.nice-select.min.js"></script>
-    
-  <script src="./assets/vendor/fancybox/js/jquery.fancybox.min.js"></script>
-
-  <script src="./assets/vendor/wow/wow.min.js"></script>
-
-  <script src="./assets/vendor/animateNumber/jquery.animateNumber.min.js"></script>
-
-  <script src="./assets/vendor/waypoints/jquery.waypoints.min.js"></script>
-
-  <script src="./assets/js/google-maps.js"></script>
-    
-  <script src="./assets/js/topbar-virtual.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sanjiv Kannaa: DevSecOps &amp; Database Automation</title>
+  <meta name="description" content="Sanjiv Kannaa: DevSecOps engineer and cybersecurity enthusiast who builds database automation, self-serve tooling and secure infrastructure.">
+  <meta name="theme-color" content="#07090d">
+  <meta property="og:title" content="Sanjiv Kannaa: DevSecOps &amp; Database Automation">
+  <meta property="og:description" content="Automation gives us the opportunity for innovation.">
+  <meta property="og:image" content="./assets/img/jsk-logo.jpeg">
+  <link rel="icon" type="image/jpeg" href="./assets/img/jsk-logo.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="./assets/site/site.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
 </head>
-<body class="theme-red">
-  
-  <!-- Back to top button -->
-  <div class="btn-back_to_top">
-    <span class="ti-arrow-up"></span>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="bg" aria-hidden="true">
+    <canvas id="topology"></canvas>
+    <div class="bg-grid"></div>
+    <div class="bg-glow bg-glow--a"></div>
+    <div class="bg-glow bg-glow--b"></div>
   </div>
-  
-  <!-- Setting button -->
-  <div class="config">
-    <div class="template-config">
-      <!-- Settings -->
-      <div class="d-block">
-        <button class="btn btn-fab btn-sm" id="sideel" title="Settings"><span class="ti-settings"></span></button>
-      </div>
-    </div>
-    <div class="set-menu">
-      <p>Select Color</p>
-      <div class="color-bar" data-toggle="selected">
-        <span class="color-item bg-theme-red selected" data-class="theme-red"></span>
-        <span class="color-item bg-theme-blue" data-class="theme-blue"></span>
-        <span class="color-item bg-theme-green" data-class="theme-green"></span>
-        <span class="color-item bg-theme-orange" data-class="theme-orange"></span>
-        <span class="color-item bg-theme-purple" data-class="theme-purple"></span>
-      </div>
-    </div>
-  </div>
-  
-  <div class="vg-page page-home" id="home" style="background-image: url(./assets/img/bg_image_1.jpg)">
-    <!-- Navbar -->
-    <div class="navbar navbar-expand-lg navbar-dark sticky" data-offset="500">
-      <div class="container">
-        <a href="" class="navbar-brand">MyPortfolio</a>
-        <button class="navbar-toggler" data-toggle="collapse" data-target="#main-navbar" aria-expanded="true">
-          <span class="ti-menu"></span>
+
+  <header class="nav" id="top">
+    <div class="nav__inner container">
+      <a class="nav__brand" href="#home" aria-label="Sanjiv Kannaa, back to top">
+        <img src="./assets/img/jsk-logo.jpeg" alt="" width="32" height="32">
+        <span>sanjiv<span class="accent">@</span>kannaa</span>
+      </a>
+      <nav class="nav__links" id="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#stack">Stack</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to light theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
         </button>
-        <div class="collapse navbar-collapse" id="main-navbar">
-          <ul class="navbar-nav ml-auto">
-            <li class="nav-item active">
-              <a href="#home" class="nav-link" data-animate="scrolling">Home</a>
-            </li>
-            <li class="nav-item">
-              <a href="#about" class="nav-link" data-animate="scrolling">About</a>
-            </li>
-            <li class="nav-item">
-              <a href="#experience" class="nav-link" data-animate="scrolling">Experience</a>
-            </li>
-            <li class="nav-item">
-              <a href="#achievement" class="nav-link" data-animate="scrolling">Achievement</a>
-            </li>
-            <li class="nav-item">
-              <a href="#contact" class="nav-link" data-animate="scrolling">Contact</a>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </div> <!-- End Navbar -->
-    <!-- Caption header -->
-    <div class="caption-header text-center wow zoomInDown">
-      <h5 class="fw-normal">Welcome</h5>
-      <h1 class="fw-light mb-4">I'm <b class="fg-theme">Sanjiv</b> Kannaa</h1>
-      <div class="badge">DevSecOps Engineer / CyberSecurity Enthusiast</div>
-    </div> <!-- End Caption header -->
-  </div>
-  
-  <div class="vg-page page-about" id="about">
-    <div class="container py-5">
-      <div class="row">
-        <div class="col-lg-4 py-3">
-          <div class="img-place wow fadeInUp">
-            <img src="./assets/img/passportpic.jpg" alt="" style="border: 5px solid red;">
-          </div>
-        </div>
-        <div class="col-lg-6 offset-lg-1 wow fadeInRight">
-          <h1 class="fw-light">Sanjiv Kannaa</h1>
-          <h5 class="fg-theme mb-3">DevOps Engineer / CyberSecurity Enthusiast</h5>
-          <p class="text-muted">"Automation" will give us opportunity for "Innovation".<br>Love learning new technology.</p>
-          <ul class="theme-list">
-            <li><b>From:</b> Chennai, India</li>
-            <li><b>Lives In:</b> Pune, India</li>
-            <li><b>Age:</b> 21</li>
-            <li><b>Gender:</b> Male</li>
-          </ul>
-          <button class="btn btn-theme-outline" type="submit" onclick="window.open('./assets/RESUME.pdf')">Download Resume</button>
-        </div>
+        <button class="icon-btn nav__burger" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span>
+        </button>
       </div>
     </div>
-    <div class="container py-5">
-      <h1 class="text-center fw-normal wow fadeIn"><b>My Skills</b></h1>
-      <div class="row mt-5">
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" width="278" height="128">
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="GoLang" width="278" height="128">
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="https://shields.io/badge/JavaScript-F7DF1E?logo=JavaScript&logoColor=000&style=flat-square" alt="JavaScript" width="258" height="128">
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" width="278" height="128">
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" width="278" height="128">
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite3" width="278" height="128">
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" width="278" height="128">
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="https://img.shields.io/badge/redis-%23DD0031.svg?&style=for-the-badge&logo=redis&logoColor=white" alt="Redis" width="278" height="128">
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="./assets/img/logo/docker.png" alt="docker" width="278" height="128">
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="./assets/img/logo/jenkins.png" alt="jenkins" width="270" height="128">
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="./assets/img/logo/nginx.png" alt="nginx" width="278" height="128">
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="./assets/img/logo/k8s.png" alt="kubernetes" width="278" height="128">
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="aws" width="278" height="128">
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="./assets/img/logo/ansible.png" alt="ansible" width="258" height="128">
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="./assets/img/logo/terraform.jpeg" alt="terraform" width="278" height="128">
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <!-- <div class="container py-5">
-    <h1 class="text-center fw-normal wow fadeIn">Currently Learning</h1>
-      <p>HeadScale, TailScale</p>
-      <p>Ansible</p>
-      <p>Terraform</p>
-    </div>
-      <div class="row mt-5"> 
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="aws" width="278" height="128">
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="./assets/img/logo/ansible.png" alt="ansible" width="258" height="128">
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="./assets/img/logo/terraform.jpeg" alt="terraform" width="278" height="128">
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="nikiston" width="278" height="128">
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" alt="nikiston" width="278" height="128">
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="nikiston" width="278" height="128">
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="nikiston" width="278" height="128">
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="https://img.shields.io/badge/redis-%23DD0031.svg?&style=for-the-badge&logo=redis&logoColor=white" alt="nikiston" width="278" height="128">
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="./assets/img/logo/docker.png" alt="nikiston" width="278" height="128">
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="./assets/img/logo/jenkins.png" alt="nikiston" width="270" height="128">
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="./assets/img/logo/nginx.png" alt="nikiston" width="278" height="128">
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    -->
+  </header>
 
-    
+  <main id="main">
+    <!-- ========== HERO ========== -->
+    <section class="hero container" id="home" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <p class="eyebrow"><span class="pulse" aria-hidden="true"></span> From Chennai · living in Pune, India</p>
+        <h1 class="hero__title" id="hero-title">
+          <span class="hero__hi">Hi, I'm</span>
+          Sanjiv <span class="gradient-text">Kannaa</span>
+        </h1>
+        <p class="hero__role">
+          <span class="mono muted">&gt;</span>
+          <span class="rotator" id="rotator" aria-live="off">DevSecOps Engineer</span><span class="caret" aria-hidden="true"></span>
+        </p>
+        <p class="hero__pitch">
+          I build the tooling that lets teams run databases safely without waiting on a DBA:
+          RBAC-gated self-serve queries, automated provisioning and on-call intelligence.
+          <em>"Automation" gives us the opportunity for "Innovation".</em>
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="./assets/RESUME.pdf" target="_blank" rel="noopener">
+            Download résumé
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="#contact">Get in touch</a>
+          <a class="btn btn--icon" href="https://github.com/sanjivkannaa/" target="_blank" rel="noopener" aria-label="GitHub profile">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.7 5.38-5.27 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+          </a>
+          <a class="btn btn--icon" href="https://linkedin.com/in/sanjivkannaa" target="_blank" rel="noopener" aria-label="LinkedIn profile">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+          </a>
+        </div>
+      </div>
 
+      <div class="hero__terminal reveal" aria-label="Terminal summary">
+        <div class="terminal">
+          <div class="terminal__bar">
+            <span class="dot dot--r"></span><span class="dot dot--y"></span><span class="dot dot--g"></span>
+            <span class="terminal__title mono">sanjiv@prod-ro: ~</span>
+          </div>
+          <pre class="terminal__body mono" id="terminal"><code><span class="t-prompt">$</span> whoami
+sanjiv-kannaa · devsecops engineer
+<span class="t-prompt">$</span> psql -c "SELECT focus FROM sanjiv;"
+<span class="t-dim">        focus
+───────────────────────</span>
+ database automation
+ devsecops
+ cybersecurity
+<span class="t-dim">(3 rows)</span>
+<span class="t-prompt">$</span> <span class="t-ok">gandalf</span> --self-serve --rbac
+<span class="t-ok">✓</span> query approved · row limit enforced
+<span class="t-prompt">$</span> <span class="caret caret--block"></span></code></pre>
+        </div>
+      </div>
 
-    <div class="container pt-5" id="experience">
-      <div class="row">
-        <div class="col-md-6 wow fadeInRight">
-          <h2 class="fw-normal"><b>Education</b></h2>
-          <ul class="timeline mt-4 pr-md-5">
-            <li>
-              <div class="title">2021 - 2025</div>
-              <div class="details">
-                <h5>National Institute of Technology Tiruchirappalli</h5>
-                <small class="fg-theme">Bachelor of Technology (B.Tech.) CSE</small>
-                <p>Ranked 8th among top engineering institutions in India as per NIRF ranking.</p>
-                <p><b>Course Work</b>: Database Management, Operating system, computer networks</p>
-              </div>
-            </li>
-            <li>
-              <div class="title">2021</div>
-              <div class="details">
-                <h5>Maharishi Vidya Mandir Sr.Sec.School</h5>
-                <small class="fg-theme">AISSCE - class XII</small>
-              </div>
-            </li>
-            <li>
-              <div class="title">2019</div>
-              <div class="details">
-                <h5>Maharishi Vidya Mandir Sr.Sec.School</h5>
-                <small class="fg-theme">AISSE - class X</small>
-              </div>
-            </li>
+      <a class="hero__scroll" href="#about" aria-label="Scroll to About">
+        <span class="mono">scroll</span>
+        <span class="hero__scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ========== STATS ========== -->
+    <section class="stats container reveal" aria-label="Highlights">
+      <div class="stat">
+        <span class="stat__num"><span class="count" data-to="40">40</span>%</span>
+        <span class="stat__label">less DBA intervention from database automation</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num"><span class="count" data-to="35">35</span>%</span>
+        <span class="stat__label">faster query resolution times</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num"><span class="count" data-to="2000">2000</span>+</span>
+        <span class="stat__label">concurrent users on the Sports Registration Portal</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num">SIH&nbsp;'23</span>
+        <span class="stat__label">Smart India Hackathon winners</span>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="section container" id="about" aria-labelledby="about-title">
+      <div class="section__head reveal">
+        <span class="section__index mono">01</span>
+        <h2 id="about-title">About</h2>
+      </div>
+      <div class="about">
+        <figure class="about__photo reveal">
+          <div class="about__frame">
+            <img src="./assets/img/passportpic.jpg" alt="Portrait of Sanjiv Kannaa" width="413" height="531" loading="lazy" decoding="async">
+          </div>
+          <figcaption class="mono">~/sanjiv/portrait.jpg</figcaption>
+        </figure>
+        <div class="about__text reveal">
+          <p class="lead">
+            DevOps &amp; DevSecOps engineer and cybersecurity enthusiast who loves learning new technology,
+            and who believes <span class="accent">automation</span> is what makes room for <span class="accent">innovation</span>.
+          </p>
+          <p>
+            A Computer Science graduate of <strong>NIT Tiruchirappalli</strong>, I've worked across database
+            automation, enterprise VPNs, post-quantum cryptography and high-traffic web platforms, and
+            competed in CTFs and national hackathons along the way. I received Razorpay's
+            <strong>Vanguard Award</strong> for database automation work that cut DBA intervention by 40%.
+          </p>
+          <dl class="facts">
+            <div><dt class="mono">from</dt><dd>Chennai, India</dd></div>
+            <div><dt class="mono">lives_in</dt><dd>Pune, India</dd></div>
+            <div><dt class="mono">degree</dt><dd>B.Tech CSE, NIT Trichy</dd></div>
+            <div><dt class="mono">currently</dt><dd>Bajaj Auto Credit Ltd.</dd></div>
+          </dl>
+          <a class="btn btn--ghost" href="./assets/RESUME.pdf" target="_blank" rel="noopener">View résumé (PDF)</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EXPERIENCE ========== -->
+    <section class="section container" id="experience" aria-labelledby="exp-title">
+      <div class="section__head reveal">
+        <span class="section__index mono">02</span>
+        <h2 id="exp-title">Experience</h2>
+      </div>
+
+      <ol class="timeline">
+        <li class="timeline__item reveal">
+          <div class="timeline__meta mono">Jul 2025 · Present</div>
+          <article class="card timeline__card">
+            <header>
+              <h3>Bajaj Auto Credit Ltd.</h3>
+              <p class="role">Graduate Trainee Engineer</p>
+            </header>
+            <p>Exploring roles across departments within Tech and Digital Transformation.</p>
+          </article>
+        </li>
+
+        <li class="timeline__item reveal">
+          <div class="timeline__meta mono">Mar 2024 · Jun 2024</div>
+          <article class="card timeline__card">
+            <header>
+              <h3>PQstation <span class="muted">· Start-up</span></h3>
+              <p class="role">Software Development Intern · Founding Engineer</p>
+            </header>
+            <p>
+              A growing start-up under the guidance of <a href="https://www.ntu.edu.sg/" target="_blank" rel="noopener">NTU Singapore</a>,
+              and the first in South-East Asia to work in Post-Quantum Cryptography. Proud to be one of its founding engineers.
+            </p>
+          </article>
+        </li>
+
+        <li class="timeline__item timeline__item--award reveal">
+          <div class="timeline__meta mono">Feb 2023</div>
+          <article class="card timeline__card card--glow">
+            <header>
+              <h3>Razorpay</h3>
+              <p class="role"><span class="badge">🏆 The Vanguard Award</span></p>
+            </header>
+            <p>
+              Recognised for exceptional contributions within six months of joining. Led critical database
+              automation initiatives that <strong>reduced DBA intervention by 40%</strong> and
+              <strong>improved query resolution times by 35%</strong>.
+            </p>
+          </article>
+        </li>
+
+        <li class="timeline__item reveal">
+          <div class="timeline__meta mono">Dec 2022 · Dec 2023</div>
+          <article class="card timeline__card">
+            <header>
+              <h3>Vortex, NITT <span class="muted">· College Club</span></h3>
+              <p class="role">Software Developer</p>
+            </header>
+            <p>Worked on the main Vortex website: <a href="https://vortex.nitt.edu" target="_blank" rel="noopener">vortex.nitt.edu</a></p>
+          </article>
+        </li>
+
+        <li class="timeline__item reveal">
+          <div class="timeline__meta mono">Aug 2022 · Present</div>
+          <article class="card timeline__card">
+            <header>
+              <h3>Spider R&amp;D <span class="muted">· College Club</span></h3>
+              <p class="role">DevOps &amp; Security Engineer</p>
+            </header>
+            <p>
+              Ran DevOps and security operations for development and production systems. Worked on internal projects
+              such as an enterprise VPN and a self-hosted code repository, and took part in CTFs, hackathons
+              (Kavach '23 Finale, SIH '23) and workshops.
+            </p>
+          </article>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section class="section container" id="projects" aria-labelledby="proj-title">
+      <div class="section__head reveal">
+        <span class="section__index mono">03</span>
+        <h2 id="proj-title">Featured work</h2>
+        <p class="section__sub">Database automation that replaces tickets with guard-railed self-service.</p>
+      </div>
+
+      <div class="featured">
+        <article class="card feature feature--wide reveal" data-tilt>
+          <div class="feature__head">
+            <span class="feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="7.5" ry="3"/><path d="M4.5 5.5v6.5c0 1.66 3.36 3 7.5 3s7.5-1.34 7.5-3V5.5M4.5 12v6.5c0 1.66 3.36 3 7.5 3s7.5-1.34 7.5-3V12"/></svg>
+            </span>
+            <div>
+              <p class="kicker mono">project · gandalf</p>
+              <h3>Gandalf: Database Operation Automation</h3>
+            </div>
+          </div>
+          <p class="feature__desc">Safe, auditable access to databases, so people get answers without ever logging in directly.</p>
+          <ul class="checklist">
+            <li>Database metadata management (schema, structure, size) without direct user login</li>
+            <li>RBAC-enabled query execution: self-serve flows for production and stage clusters</li>
+            <li>Query-type restrictions, row limits and execution time windows</li>
+            <li>Escalation protocols for peak-hour queries</li>
+            <li>Multi-account, multi-VPC, multi-region database provisioning with cost approval</li>
+            <li>Automated schema versioning via GitHub</li>
+            <li>Partitioning and purging monitoring with failure alerts</li>
+          </ul>
+          <div class="tags"><span>RBAC</span><span>Self-serve</span><span>Provisioning</span><span>Schema versioning</span></div>
+        </article>
+
+        <article class="card feature reveal" data-tilt>
+          <div class="feature__head">
+            <span class="feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0-6 6v3.5L4 16h16l-2-3.5V9a6 6 0 0 0-6-6zM9.5 19a2.5 2.5 0 0 0 5 0"/></svg>
+            </span>
+            <div>
+              <p class="kicker mono">project · hobbit</p>
+              <h3>Hobbit: On-Call Alert Intelligence</h3>
+            </div>
+          </div>
+          <ul class="checklist">
+            <li>Alert analysis with application-code context</li>
+            <li>Query optimisation suggestions for teams</li>
+            <li>Query killing via fingerprint-based "sniper" options</li>
+            <li>Historical anomaly detection using CloudWatch / Performance Insights</li>
+          </ul>
+          <div class="tags"><span>On-call</span><span>CloudWatch</span><span>Performance Insights</span></div>
+        </article>
+
+        <article class="card feature reveal" data-tilt>
+          <div class="feature__head">
+            <span class="feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.5 3.2 8.2 7.5 9.5 4.3-1.3 7.5-5 7.5-9.5V6L12 3z"/><path d="m8.8 12 2.2 2.2 4.3-4.4"/></svg>
+            </span>
+            <div>
+              <p class="kicker mono">project · compliance</p>
+              <h3>Compliance &amp; Automation</h3>
+            </div>
+          </div>
+          <ul class="checklist">
+            <li>Automated database backup monitoring and restoration testing</li>
+            <li>JIT access controls and version patching updates</li>
+            <li>Database upscale automation</li>
+          </ul>
+          <div class="tags"><span>Backups</span><span>JIT access</span><span>Patching</span></div>
+        </article>
+      </div>
+
+      <h3 class="subhead reveal">Projects &amp; events</h3>
+      <div class="grid-projects">
+        <article class="card project reveal">
+          <p class="project__date mono">Feb – Jun 2024 · Team Lead</p>
+          <h4>Post-Quantum Vulnerability Scanner</h4>
+          <p>Built on top of <a href="https://github.com/open-quantum-safe/oqs-demos/tree/main/wireshark" target="_blank" rel="noopener">Open Quantum Safe Wireshark</a>: captures the network traffic of a computer or a network of computers and performs security analysis.</p>
+          <div class="tags"><span>Python (Flask)</span><span>Wireshark</span><span>Docker</span><span>Electron JS</span></div>
+        </article>
+
+        <article class="card project reveal">
+          <p class="project__date mono">Dec 2023 · Winners</p>
+          <h4>Smart India Hackathon 2023</h4>
+          <p>A Python module that compresses data packets in the data link layer, plus a peer-to-peer video streaming platform that efficiently transfers live video over low-bandwidth channels.</p>
+          <div class="tags"><span>Python</span><span>Zstandard</span></div>
+        </article>
+
+        <article class="card project reveal">
+          <p class="project__date mono">Oct 2023 – Present · Product Maintainer</p>
+          <h4>Spider VPN</h4>
+          <p>An enterprise VPN service: a secure channel to reach admin panels, API documentation, SSH access and more.</p>
+          <div class="tags"><span>Headscale</span><span>Tailscale</span><span>GitHub OAuth</span></div>
+        </article>
+
+        <article class="card project reveal">
+          <p class="project__date mono">Jun – Dec 2023 · Developer &amp; Maintainer</p>
+          <h4>NoCaine</h4>
+          <p>An intelligent dark-web crawler built to discover and de-anonymise illegal websites on the Tor network.</p>
+          <div class="tags"><span>Go</span><span>Python</span><span>Apache Kafka</span><span>Docker</span><span>MongoDB</span><span>Redis</span><span>RoBERTa LLM</span></div>
+          <a class="project__link" href="https://github.com/sanjivkannaa/nocaine" target="_blank" rel="noopener">View on GitHub <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="card project reveal">
+          <p class="project__date mono">Aug 2023 · Grand Finale</p>
+          <h4>Kavach '23</h4>
+          <p>A cybersecurity hackathon run by AICTE with several government organisations. The first version of <strong>NoCaine</strong> was presented at the grand finale.</p>
+          <div class="tags"><span>Cybersecurity</span><span>Hackathon</span></div>
+        </article>
+
+        <article class="card project reveal">
+          <p class="project__date mono">May – Jul 2023 · DevOps Engineer</p>
+          <h4>Sports Registration Portal</h4>
+          <p>NIT Trichy's gRPC-based portal handles 2000+ concurrent users: about 350 seats, 5000+ students competing for them, and slots that fill within 2–3 minutes.</p>
+          <div class="tags"><span>Go</span><span>JavaScript</span><span>MySQL</span><span>gRPC</span><span>Docker</span><span>ghz (load testing)</span></div>
+          <a class="project__link" href="https://medium.com/spidernitt/decoding-the-architecture-c63b006488a3" target="_blank" rel="noopener">Read the architecture write-up <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="card project reveal">
+          <p class="project__date mono">Jul 2023 · DevOps Engineer</p>
+          <h4>Sportsfete.org</h4>
+          <p>The website of NIT Trichy's annual sports festival, run by Spider. The new version added a betting game: everyone starts with the same coins, and the top holder wins Sportsfete goodies.</p>
+          <div class="tags"><span>JavaScript</span><span>Docker</span><span>MongoDB (transactions, replica set)</span></div>
+          <a class="project__link" href="https://sportsfete.org" target="_blank" rel="noopener">Visit website <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="card project reveal">
+          <p class="project__date mono">2023 · Web Hosting</p>
+          <h4>profnitt.nitt.edu</h4>
+          <p>Hosting for Prof NITT, the Finance and Investment club of NIT Trichy.</p>
+          <div class="tags"><span>JavaScript</span><span>Docker</span><span>MongoDB</span></div>
+          <a class="project__link" href="https://profnitt.nitt.edu" target="_blank" rel="noopener">Visit website <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="card project project--misc reveal">
+          <p class="project__date mono">Misc</p>
+          <h4>CTFs &amp; workshops</h4>
+          <p>Competed in CTF events including SekaiCTF, CS Rumble, TetCTF and bi0s. Spoke at Spider workshops on web development, cybersecurity and the dark web.</p>
+          <div class="tags"><span>CTF</span><span>Speaking</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== STACK ========== -->
+    <section class="section container" id="stack" aria-labelledby="stack-title">
+      <div class="section__head reveal">
+        <span class="section__index mono">04</span>
+        <h2 id="stack-title">Tech stack</h2>
+      </div>
+      <div class="stack">
+        <div class="card stack__group reveal">
+          <p class="kicker mono">-- languages</p>
+          <ul class="chips">
+            <li style="--c:#3776ab">Python</li>
+            <li style="--c:#00add8">Go</li>
+            <li style="--c:#f7df1e">JavaScript</li>
+            <li style="--c:#659ad2">C++</li>
           </ul>
         </div>
-        <div class="col-md-6 wow fadeInRight" data-wow-delay="200ms">
-          <h2 class="fw-normal"><b>Experience</b></h2>
-          <ul class="timeline mt-4 pr-md-5">
-            <li>
-              <div class="title">July 2025 - Current</div>
-              <div class="details">
-                <h5>Bajaj Auto Credit Ltd.</h5>
-                <small class="fg-theme">Graduate Trainee Engineer</small>
-                <p>Exploring potential roles across departments with Tech and Digital Transformation.<br></p>
-              </div>
-            </li>
-            <li>
-              <div class="title">March 2024 - June 2024</div>
-              <div class="details">
-                <h5>PQstation | StartUp</h5>
-                <small class="fg-theme">Software development intern</small>
-                <p>PQstation is a growing start-up under the guidance of <a href="https://www.ntu.edu.sg/">NTU singapore</a>. It is the first start-up in South-East Asia to work in the domain of Post Quantum Cryptography, And I am proud to be one of the founding Engineers.<br></p>
-              </div>
-            </li>
-            <li>
-              <div class="title">Aug 2022 - Current</div>
-              <div class="details">
-                <h5>Spider R&D | College Club</h5>
-                <small class="fg-theme">DevOps, Security Engineer</small>
-                <p> Performed DevOps and security operations for various development and production systems. Took part in various internal projects such as enterprise VPN, self hosted code repository, etc. Participated in various events such as CTFs, Hackathons(Kavach 23’ Finale, SIH 23’), Workshops etc.<br></p>
-              </div>
-            </li>
-            <li>
-              <div class="title">Dec 2022 - Dec 2023</div>
-              <div class="details">
-                <h5>Vortex, NITT | College Club</h5>
-                <small class="fg-theme">Software Developer</small>
-                <p> Worked on the main website of Vortex. <br> site => <a href="https://vortex.nitt.edu" target="_blank">vortex.nitt.edu</a> </p>
-              </div>
-            </li>
+        <div class="card stack__group reveal">
+          <p class="kicker mono">-- datastores</p>
+          <ul class="chips">
+            <li style="--c:#4479a1">MySQL</li>
+            <li style="--c:#4ea94b">MongoDB</li>
+            <li style="--c:#dd0031">Redis</li>
+            <li style="--c:#5aa7d6">SQLite</li>
+          </ul>
+        </div>
+        <div class="card stack__group reveal">
+          <p class="kicker mono">-- infrastructure &amp; devops</p>
+          <ul class="chips">
+            <li style="--c:#2496ed">Docker</li>
+            <li style="--c:#326ce5">Kubernetes</li>
+            <li style="--c:#ff9900">AWS</li>
+            <li style="--c:#7b42bc">Terraform</li>
+            <li style="--c:#ee0000">Ansible</li>
+            <li style="--c:#d24939">Jenkins</li>
+            <li style="--c:#009639">Nginx</li>
           </ul>
         </div>
       </div>
-    </div>
-  </div>
-  <div class="row mt-5">
-    <div class="col-md-12 wow fadeInRight">
-      <h2 class="fw-normal"><b>Projects & Events</b></h2>
-      <ul class="timeline mt-4 pr-md-5">
-        <li>
-          <div class="title">Feb-June 2024</div>
-          <div class="details">
-            <h5><a href="https://sanjivkannaa.github.io/projects/pq-vuln-scanner" style="color:black">Post Quantum Vulnerability Scanner System</a></h5>
-            <small class="fg-theme">Role: Team Lead</small>
-            <p>A tool built on top of open <a href="https://github.com/open-quantum-safe/oqs-demos/tree/main/wireshark">quantum safe wireshark</a>. That obtains the network traffic of a computer or a network of computers and perform security analysis.</p>
-            <h6>TechStack: Python(Flask), Wireshark, Docker, Electron JS</h6>
+    </section>
+
+    <!-- ========== ACHIEVEMENTS ========== -->
+    <section class="section container" id="achievements" aria-labelledby="ach-title">
+      <div class="section__head reveal">
+        <span class="section__index mono">05</span>
+        <h2 id="ach-title">Achievements &amp; certificates</h2>
+        <p class="section__sub">Select any card to view it full size.</p>
+      </div>
+      <ul class="gallery">
+        <li class="reveal">
+          <button class="shot" type="button" data-full="./assets/img/achievements/SIH_winners.jpeg" data-caption="Smart India Hackathon 2023 winners · Dec 2023">
+            <img src="./assets/img/achievements/SIH_winners.jpeg" alt="Team photo of the Smart India Hackathon 2023 winners" loading="lazy" decoding="async" width="1600" height="1066">
+            <span class="shot__cap"><strong>SIH '23 winners</strong><span class="mono">Dec 2023</span></span>
+          </button>
+        </li>
+        <li class="reveal">
+          <button class="shot" type="button" data-full="./assets/img/achievements/SIH_cert.jpg" data-caption="Smart India Hackathon 2023 certificate · Dec 2023">
+            <img src="./assets/img/achievements/SIH_cert.jpg" alt="Smart India Hackathon 2023 certificate" loading="lazy" decoding="async" width="2724" height="2027">
+            <span class="shot__cap"><strong>SIH '23 certificate</strong><span class="mono">Dec 2023</span></span>
+          </button>
+        </li>
+        <li class="reveal">
+          <div class="shot shot--empty">
+            <div class="shot__placeholder" aria-hidden="true"><span class="mono">kavach_23</span></div>
+            <span class="shot__cap"><strong>Kavach '23 grand finale</strong><span class="mono">Jul 2023</span></span>
           </div>
         </li>
-        <li>
-          <div class="title">Dec 2023</div>
-          <div class="details">
-            <h5><a href="https://sanjivkannaa.github.io/projects/SIH" style="color:black">Smart India Hackathon 2023</a></h5>
-            <p>Python module which compresses data packets in the data link layer.</p>
-            <p>We also successfully built a peer-to-peer video streaming platform, which can efficiently transfer live video in low bandwidth data channels</p>
-            <h6>TechStack: Python, ZStandard</h6>
-          </div>
+        <li class="reveal">
+          <button class="shot" type="button" data-full="./assets/img/achievements/nikiston.png" data-caption="Ethical Hacking course certificate · Dec 2022">
+            <img src="./assets/img/achievements/nikiston.png" alt="Ethical Hacking course certificate" loading="lazy" decoding="async" width="2000" height="1414">
+            <span class="shot__cap"><strong>Ethical Hacking course</strong><span class="mono">Dec 2022</span></span>
+          </button>
         </li>
-        <li>
-          <div class="title">Oct 2023 - Present</div>
-          <div class="details">
-            <h5><a href="https://sanjivkannaa.github.io/projects/spidervpn" style="color:black">Spider VPN</a></h5>
-            <small class="fg-theme">Role: Product Maintaned</small>
-            <p>An enterprise VPN service which can be used as a secure channel to access services like Admin Panels, API documentations, ssh access, etc.</p>
-            <h6>TechStack: HeadScale, TailScale, Github OAuth</h6>
-          </div>
+        <li class="reveal">
+          <button class="shot" type="button" data-full="./assets/img/achievements/apisec.png" data-caption="API Security Fundamentals certificate · Mar 2023">
+            <img src="./assets/img/achievements/apisec.png" alt="API Security Fundamentals certificate" loading="lazy" decoding="async" width="799" height="615">
+            <span class="shot__cap"><strong>API security fundamentals</strong><span class="mono">Mar 2023</span></span>
+          </button>
         </li>
-        <li>
-          <div class="title">June 2023 - Dec 2023</div>
-          <div class="details">
-            <h5><a href="https://sanjivkannaa.github.io/projects/nocaine" style="color:black">NoCaine</a></h5>
-            <small class="fg-theme">Role: Developer & Project Maintainer</small>
-            <p>NoCaine, a intelligent DarkWeb Crawler with the motive to discover and de-anonymize illegal websites on the TOR network.</p>
-            <h6>TechStack: GoLang, Python, Apache Kafka, Docker, MongoDB, Redis, Roberta LLM</h6>
-            <h7><a href="https://github.com/sanjivkannaa/nocaine" target="_blank">click here to go to github repo</a></h7>
-          </div>
+        <li class="reveal">
+          <button class="shot" type="button" data-full="./assets/img/achievements/sastraCTF.png" data-caption="Shaastra CTF certificate · Jan 2023">
+            <img src="./assets/img/achievements/sastraCTF.png" alt="Shaastra CTF certificate" loading="lazy" decoding="async" width="799" height="568">
+            <span class="shot__cap"><strong>Shaastra CTF</strong><span class="mono">Jan 2023</span></span>
+          </button>
         </li>
-        <li>
-          <div class="title">August 2023</div>
-          <div class="details">
-            <h5><a href="https://sanjivkannaa.github.io/projects/nocaine" style="color:black">Kavach 23'</a></h5>
-            <p>Kavach is a cybersecurity Hackathon that was conducted by AICTE (All India Council for Technical Education) along with various other government organizations. The initial version <b>Nocaine</b> was displayed in the grand finale of the hackathon.</p>
-          </div>
+        <li class="reveal">
+          <button class="shot" type="button" data-full="./assets/img/achievements/sastracoding.png" data-caption="Shaastra CodeChef programming event certificate · Jan 2023">
+            <img src="./assets/img/achievements/sastracoding.png" alt="Shaastra CodeChef programming event certificate" loading="lazy" decoding="async" width="799" height="568">
+            <span class="shot__cap"><strong>Shaastra CodeChef programming event</strong><span class="mono">Jan 2023</span></span>
+          </button>
         </li>
-        <li>
-          <div class="title">May 2023 - July 2023</div>
-          <div class="details">
-            <h5><a href="https://sanjivkannaa.github.io/projects/gym-reg" style="color:black">Sports Registration Portal</a></h5>
-            <small class="fg-theme">Role: DevOps Engineer</small>
-            <p>The Sports Registration portal of NIT Trichy is built using gRPC and is capable handing more that 2000 users accessing the site concurrently. There's a high demand for limited slots, with approximately 350 available seats and over 5000 students vying to book them. The slots typically reach full capacity within 2-3 minutes.</p><br>
-            <p>We have also published a medium article regarding the system architecture behind the Sports Reg Portal. You can check it out <a href="https://medium.com/spidernitt/decoding-the-architecture-c63b006488a3" target="_blank">here</a></p>
-            <h6>TechStack: GoLang, JavaScript, MySQL, gRPC, Docker, gzh(load testing)</h6>
-          </div>
-        </li>
-        <li>
-          <div class="title">July 2023</div>
-          <div class="details">
-            <h5><a href="https://sanjivkannaa.github.io/projects/sportsfete" style="color:black">Sportsfete.org</a></h5>
-            <small class="fg-theme">Role: DevOps Engineer</small>
-            <p>Sportsfete is the annual sports festival of NIT Trichy. And spider has been managing the website and the other webactivites of sportsfete.</p><br>
-            <p>In the new version of sportsfete, we added a feature wherein the users have a betting game on the website. Each user starts with the same amount of coins, and the one with the highest coins will get some special goodies from sportsfete.</p>
-            <h6>TechStack: JavaScript, Docker, MongoDB (Transactions and Replica Set)</h6>
-            <h7><a href="https://sportsfete.org" target="_blank">click here to go to website</a></h7>
-          </div>
-        </li>
-        <li>
-          <div class="title">2023</div>
-          <div class="details">
-            <h5>profnitt.nitt.edu</h5>
-            <small class="fg-theme">Role: Web Hosting</small>
-            <p>Prof Nitt is the Finance and Investment club of NIT Trichy.</p>
-            <h6>TechStack: JavaScript, Docker, MongoDB</h6>
-            <h7><a href="https://profnitt.nitt.edu" target="_blank">click here to go to website</a></h7>
-          </div>
-        </li>
-        <li>
-          <div class="details">
-            <h5>Misc</h5>
-            <p>I have also participated in various CTF events, sekaiCTF, CS rumble, tetCTF, bi0s to name a few.</p>
-          </div>
-        </li>
-        <li>
-          <div class="details">
-            <h5>Misc</h5>
-            <p>I have also got an opportunity to speak in various workshops conducted by Spider. I have talked on the topic of web development, cybersecurity and DarkWeb</p>
-          </div>
-        </li>
-        <!-- Add more projects as needed -->
       </ul>
-    </div>
+    </section>
+
+    <!-- ========== EDUCATION ========== -->
+    <section class="section container" id="education" aria-labelledby="edu-title">
+      <div class="section__head reveal">
+        <span class="section__index mono">06</span>
+        <h2 id="edu-title">Education</h2>
+      </div>
+      <div class="edu">
+        <article class="card edu__main reveal">
+          <p class="kicker mono">2021 – 2025</p>
+          <h3>National Institute of Technology, Tiruchirappalli</h3>
+          <p class="role">Bachelor of Technology (B.Tech), Computer Science &amp; Engineering</p>
+          <p>Ranked 8th among India's engineering institutions in the NIRF rankings.</p>
+          <p class="muted"><strong>Coursework:</strong> Database Management, Operating Systems, Computer Networks</p>
+        </article>
+        <article class="card edu__item reveal">
+          <p class="kicker mono">2021</p>
+          <h3>Maharishi Vidya Mandir Sr. Sec. School</h3>
+          <p class="role">AISSCE · Class XII</p>
+        </article>
+        <article class="card edu__item reveal">
+          <p class="kicker mono">2019</p>
+          <h3>Maharishi Vidya Mandir Sr. Sec. School</h3>
+          <p class="role">AISSE · Class X</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section container contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact__card card reveal">
+        <p class="kicker mono">07 · contact</p>
+        <h2 id="contact-title">Let's build something <span class="gradient-text">reliable</span>.</h2>
+        <p class="contact__lead">Whether it's database automation, DevSecOps or a security deep-dive, my inbox is open.</p>
+        <div class="contact__email">
+          <a class="btn btn--primary btn--lg" href="mailto:jsanjiv2003@gmail.com">jsanjiv2003@gmail.com</a>
+          <button class="btn btn--ghost" type="button" id="copy-email" data-email="jsanjiv2003@gmail.com">Copy email</button>
+          <span class="copy-status mono" id="copy-status" role="status" aria-live="polite"></span>
+        </div>
+        <ul class="socials">
+          <li><a href="https://linkedin.com/in/sanjivkannaa" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/sanjivkannaa/" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://gitlab.com/sanjivkannaa" target="_blank" rel="noopener">GitLab <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.instagram.com/sanjiv_kannaa_jeganathan" target="_blank" rel="noopener">Instagram <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p class="mono muted">© <span id="year">2026</span> Sanjiv Kannaa</p>
+    <a class="mono" href="#home">back to top ↑</a>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Certificate viewer" hidden>
+    <button class="lightbox__close icon-btn" type="button" aria-label="Close viewer">✕</button>
+    <button class="lightbox__nav lightbox__nav--prev icon-btn" type="button" aria-label="Previous image">‹</button>
+    <figure class="lightbox__figure">
+      <img id="lightbox-img" src="./assets/img/jsk-logo.jpeg" alt="">
+      <figcaption id="lightbox-cap" class="mono"></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next icon-btn" type="button" aria-label="Next image">›</button>
   </div>
-  
-  <div class="vg-page page-service">
-    <div class="container">
-      <h2 class="fw-normal"><b>Achievements</b></h2>
-      <div class="row mt-5">
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="./assets/img/achievements/SIH_winners.jpeg" alt="SIH_win" width="208" height="128">
-              <h4 class="fg-theme">SIH 23' winners</h4>
-              <p>Dec 2023</p>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="./assets/img/achievements/SIH_cert.jpg" alt="SIH_cert" width="208" height="128">
-              <h4 class="fg-theme">SIH 23' certificate</h4>
-              <p>Dec 2023</p>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="./assets/img/achievements/kavach_cert.png" alt="kavach_cert" width="208" height="128">
-              <h4 class="fg-theme">Kavach 23' grand finale</h4>
-              <p>July 2023</p>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="./assets/img/achievements/nikiston.png" alt="nikiston" width="208" height="128">
-              <h4 class="fg-theme">Ethical Hacking Course</h4>
-              <p>Dec 2022</p>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="./assets/img/achievements/apisec.png" alt="apisec" width="208" height="128">
-              <h4 class="fg-theme">API security fundamentals</h4>
-              <p>March 2023</p>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="./assets/img/achievements/sastraCTF.png" alt="sastraCTF" width="208" height="128">
-              <h4 class="fg-theme">Shaastra CTF</h4>
-              <p>Jan 2023</p>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4 col-xl-3">
-          <div class="card card-service wow fadeInUp">
-            <div class="caption">
-              <img src="./assets/img/achievements/sastracoding.png" alt="sastracoding" width="208" height="128">
-              <h4 class="fg-theme">Shaastra CodeChef Programming event</h4>
-              <p>Jan 2023</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  
-  <!-- Footer -->
-  <div class="vg-footer" id="contact">
-    <h1 class="text-center">Contact me.</h1>
-    <div class="container">
-      <div class="row justify-content-center mt-3">
-        <div class="row">
-            <div class="list-unstyled">
-              <a href="https://linkedin.com/in/sanjivkannaa" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white"></img></a>
-              <a href="https://github.com/sanjivkannaa/" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"></img></a>
-              <a href="https://www.instagram.com/sanjiv_kannaa_jeganathan" target="_blank"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white"></img></a>
-              <a href="https://gitlab.com/sanjivkannaa" target="_blank"><img src="https://img.shields.io/badge/GitLab-330F63?style=for-the-badge&logo=gitlab&logoColor=white"></img></a>
-              <!-- <a href="https://www.hackerrank.com/profile/CS25_116" target="_blank"><img src="https://img.shields.io/badge/-Hackerrank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white"></img></a> -->
-              <!-- <a href="https://www.leetcode.com/jsk32233" target="_blank"><img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black"></img></a> -->
-              <a href="mailto: jsanjiv2003@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></img></a>
-              <!-- <a href="call: 9566250207" target="_blank">Phone: +91 9566250207</a></li> -->
-            </div>
-        </div>
-      </div>
-      <div class="row justify-content-center mt-3">
-        <p>Updated: Nov 2024</p>
-      </div>
-    </div>
-  </div> <!-- End footer -->
-  
+
+  <script src="./assets/site/site.js" defer></script>
 </body>
 </html>
