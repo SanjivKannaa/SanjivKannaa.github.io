@@ -111,7 +111,7 @@
 
   /* ---------- Role rotator ---------- */
   var rotator = $('#rotator');
-  var roles = ['DevSecOps Engineer', 'Database Automation', 'CyberSecurity Enthusiast', 'DevOps Engineer'];
+  var roles = ['Database Administrator', 'Database Automation', 'Database Reliability', 'CyberSecurity Enthusiast'];
   if (rotator && !reduceMotion) {
     var ri = 0, ci = roles[0].length, deleting = true;
     function tick() {
