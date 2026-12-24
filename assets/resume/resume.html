@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sanjiv Kannaa J - Resume</title>
+<!-- Source of assets/RESUME.pdf. Render: ~/.agent-browser/browsers/chrome-*/chrome --headless --no-pdf-header-footer --print-to-pdf=../RESUME.pdf resume.html -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 8mm 11mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font: 8.6pt/1.32 Inter, Arial, sans-serif; color: #1f2933; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  a { color: inherit; text-decoration: none; }
+  .accent { color: #0f766e; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid #0f766e; padding-bottom: 7px; margin-bottom: 9px; }
+  h1 { font-size: 22pt; font-weight: 700; letter-spacing: -.02em; line-height: 1.05; }
+  .title { font-size: 10.5pt; font-weight: 600; color: #0f766e; margin-top: 3px; }
+  .contact { text-align: right; font-size: 8.6pt; line-height: 1.55; color: #3e4c59; }
+  .contact a { border-bottom: 1px solid #cbd2d9; }
+  h2 { font-size: 8.6pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #0f766e; margin: 8px 0 4px; display: flex; align-items: center; gap: 8px; }
+  h2::after { content: ""; flex: 1; height: 1px; background: #d9e2ec; }
+  .summary { color: #323f4b; }
+  .entry { margin-bottom: 5px; break-inside: avoid; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+  .row h3 { font-size: 10pt; font-weight: 600; }
+  .row h3 span { font-weight: 500; color: #52606d; }
+  .meta { font-size: 8.4pt; color: #616e7c; white-space: nowrap; }
+  .stack { font: 500 7.6pt "JetBrains Mono", monospace; color: #0f766e; white-space: nowrap; }
+  ul { padding-left: 14px; }
+  li { margin: 1.5px 0; }
+  li::marker { color: #0f766e; }
+  .award { display: inline-block; font-size: 8pt; font-weight: 600; color: #7c2d12; background: #fff7ed; border: 1px solid #fed7aa; border-radius: 3px; padding: 0 5px; margin-left: 4px; }
+  .skills { display: grid; grid-template-columns: 128px 1fr; gap: 2px 10px; }
+  .skills dt { font-weight: 600; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18px; }
+  b { font-weight: 600; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Sanjiv Kannaa J</h1>
+    <div class="title">Database Administrator · Database Automation &amp; Reliability</div>
+  </div>
+  <div class="contact">
+    Gurugram, India · +91 9566250207<br>
+    <a href="mailto:jsanjiv2003@gmail.com">jsanjiv2003@gmail.com</a><br>
+    <a href="https://sanjivkannaa.github.io/">sanjivkannaa.github.io</a> ·
+    <a href="https://linkedin.com/in/sanjivkannaa">LinkedIn</a> ·
+    <a href="https://github.com/sanjivkannaa">GitHub</a>
+  </div>
+</header>
+
+<h2>Summary</h2>
+<p class="summary">
+  Database Administrator at Razorpay who builds the automation that lets engineering teams work with production
+  databases safely without waiting on a DBA: RBAC-gated self-serve queries, automated provisioning, schema
+  versioning and on-call alert intelligence. Background in DevOps and security, with hands-on experience across
+  MySQL, PostgreSQL, MongoDB, Redis and Kafka, high-availability migrations and infrastructure as code.
+</p>
+
+<h2>Experience</h2>
+<div class="entry">
+  <div class="row"><h3>Razorpay <span>— Database Administrator</span><span class="award">🏆 The Vanguard Award</span></h3><span class="meta">Present · Gurugram</span></div>
+  <ul>
+    <li>Led database automation initiatives that <b>reduced DBA intervention by 40%</b> and <b>improved query resolution times by 35%</b>; recognised with the Vanguard Award within six months of joining.</li>
+    <li><b>Gandalf (database operations automation):</b> metadata access (schema, structure, size) without direct logins; RBAC query execution with self-serve flows for production and stage clusters, query-type restrictions, row limits, execution windows and peak-hour escalation.</li>
+    <li>Multi-account, multi-VPC, multi-region database provisioning with cost approval; automated schema versioning via GitHub; partitioning/purging monitoring with failure alerts.</li>
+    <li><b>Hobbit (on-call alert intelligence):</b> alert analysis with application-code context, query optimisation suggestions, fingerprint-based query killing, and historical anomaly detection from CloudWatch and Performance Insights.</li>
+    <li>Compliance and automation: backup monitoring and restoration testing, JIT access controls, version patching and database upscale automation.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><h3>Bajaj Auto Credit Ltd <span>— Software Development Engineer</span></h3><span class="meta">Jul 2025 – Sep 2025 · Pune</span></div>
+  <ul><li>Onboarding and training across Tech and Digital Transformation departments.</li></ul>
+</div>
+<div class="entry">
+  <div class="row"><h3>NTU Singapore (PQstation) <span>— Software Development Intern</span></h3><span class="meta">Jan 2024 – Jul 2024 · Remote</span></div>
+  <ul>
+    <li>Built live network-traffic detection and cryptographic monitoring systems focused on post-quantum algorithms.</li>
+    <li>Automated backend deployments and monitoring, improving threat response time.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><h3>Spider R&amp;D, NIT Trichy <span>— Software Development Volunteer</span></h3><span class="meta">Aug 2022 – Jan 2025</span></div>
+  <ul>
+    <li>Built RESTful APIs in Flask and Node.js backed by MySQL/PostgreSQL and Redis, secured with authentication and role-based access control.</li>
+  </ul>
+</div>
+
+<h2>Projects</h2>
+<div class="entry">
+  <div class="row"><h3>magickite <span>— Tailscale home lab &amp; server</span></h3><span class="stack">Docker · Postgres · MySQL · Kafka · nginx · Tailscale · Go</span></div>
+  <ul>
+    <li>24/7 self-hosted server on a private Tailscale network: a DB lab for Postgres, MySQL, MongoDB, Redis and Kafka, a local AWS emulator with Aurora clusters, and DB automation tools.</li>
+    <li>Hosts the family's apps behind nginx with a private CA; remote access through an IP-allowlisted Tailscale Funnel with Google sign-in, access logs and weekly reports, plus a Go agent and Android app for monitoring and control.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><h3>Chaos Bank <span>— Chaos engineering (B.Tech project)</span></h3><span class="stack">Python · Node.js · React · Docker · Kubernetes · AWS · K6</span></div>
+  <ul><li>CI/CD, IaC and container orchestration with a TLS-secured backend on MySQL master-replica; a custom chaos-injection engine and K6 load tests validated fault tolerance and self-healing.</li></ul>
+</div>
+<div class="entry">
+  <div class="row"><h3>Sports Registration Portal <span>— NIT Trichy</span></h3><span class="stack">Go · gRPC · MySQL · Docker · AWS</span></div>
+  <ul><li>High-throughput registration backend serving <b>3000+ concurrent users</b> at peak; owned unit and performance testing, backend work, monitoring and maintenance.</li></ul>
+</div>
+<div class="entry">
+  <div class="row"><h3>NoCaine <span>— Event-driven dark-web crawler</span></h3><span class="stack">Python · Go · MongoDB · Redis · Kafka · RoBERTa</span></div>
+  <ul><li>Crawler that flags sites promoting illegal activity and de-anonymises them through misconfigurations, built for cyber police; built the crawler, Kafka message queueing and microservice integration.</li></ul>
+</div>
+
+<h2>Skills</h2>
+<dl class="skills">
+  <dt>Databases</dt><dd>MySQL, PostgreSQL, MongoDB, Redis, Apache Kafka; replication, HA migrations, backup &amp; restore, RBAC</dd>
+  <dt>Cloud &amp; infra</dt><dd>AWS (RDS, EC2, ECS, EKS, S3, VPC, IAM), Docker, Kubernetes, Terraform, Ansible, Linux</dd>
+  <dt>Monitoring &amp; CI/CD</dt><dd>Prometheus, Grafana, CloudWatch, Performance Insights; GitHub Actions, GitLab CI, Jenkins</dd>
+  <dt>Languages</dt><dd>Python, Go, Bash, SQL, JavaScript (Node.js), C, C++; Flask, FastAPI, SQLAlchemy, Express</dd>
+</dl>
+
+<div class="two">
+  <div>
+    <h2>Education</h2>
+    <div class="entry">
+      <div class="row"><h3>B.Tech, Computer Science &amp; Engineering</h3><span class="meta">2021 – 2025</span></div>
+      <div>NIT Tiruchirappalli · CGPA 7.25/10</div>
+    </div>
+    <h2>Languages</h2>
+    <div>English, Tamil, Hindi</div>
+  </div>
+  <div>
+    <h2>Awards</h2>
+    <ul>
+      <li>Winner, Smart India Hackathon (cybersecurity)</li>
+      <li>Runner-up, RACCAM '24 hackathon</li>
+    </ul>
+    <h2>Key achievements</h2>
+    <ul>
+      <li>Automated cloud provisioning with Terraform and Ansible, <b>cutting setup time by 70%</b>.</li>
+      <li>Infrastructure migration with <b>zero downtime</b> on a database master-replica architecture.</li>
+    </ul>
+  </div>
+</div>
+</body>
+</html>
