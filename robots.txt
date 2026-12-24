@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sanjivkannaa.github.io/sitemap.xml
